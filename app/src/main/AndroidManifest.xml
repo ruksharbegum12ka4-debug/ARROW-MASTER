@@ -4,7 +4,7 @@
 
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
-        android:label="MyGame"
+        android:label="ARROW MASTER"
         android:usesCleartextTraffic="true"
         android:hardwareAccelerated="true">
 
