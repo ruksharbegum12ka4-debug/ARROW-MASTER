@@ -4,6 +4,7 @@
 
     <application
         android:theme="@android:style/Theme.Material.Light.NoActionBar"
+        android:icon="@drawable/arrow_master"
         android:label="ARROW MASTER"
         android:usesCleartextTraffic="true"
         android:hardwareAccelerated="true">
